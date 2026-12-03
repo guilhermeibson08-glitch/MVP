@@ -1,0 +1,169 @@
+/* ================================
+   SHEILA NAILS
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --rosa: #d6336c;
+    --rosa-claro: #f783ac;
+    --fundo: #fff5f7;
+    --card: #ffffff;
+    --texto: #3d2b33;
+    --cinza: #8a737c;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+}
+
+/* CABEÇALHO */
+header {
+    background: linear-gradient(135deg, #ffe0ea, #ffc2d4);
+    padding: 50px 20px;
+    text-align: center;
+    border-bottom: 3px solid var(--rosa-claro);
+}
+
+header h1 {
+    color: var(--rosa);
+    font-size: 40px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin: 12px 0 25px;
+    color: var(--texto);
+    font-size: 18px;
+}
+
+/* BOTÃO WHATSAPP */
+.btn-whatsapp {
+    display: inline-block;
+    background: #25d366;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 18px #25d36660;
+}
+
+/* TÍTULOS */
+h2 {
+    text-align: center;
+    margin: 40px 0;
+    font-size: 28px;
+    color: var(--rosa);
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 3px;
+    background: var(--rosa-claro);
+    margin: 12px auto;
+}
+
+/* LISTA DE SERVIÇOS */
+#lista-servicos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+    padding: 30px 6%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* CARD */
+.card {
+    background: var(--card);
+    border: 1px solid #ffd6e2;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: var(--rosa-claro);
+    box-shadow: 0 10px 25px #f783ac40;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background: #ffe9ef;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.card .descricao {
+    color: var(--cinza);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.card .preco {
+    color: var(--rosa);
+    font-size: 25px;
+    font-weight: bold;
+    margin: 16px 0;
+}
+
+/* BOTÃO DO CARD */
+.btn-card {
+    display: block;
+    padding: 13px;
+    background: linear-gradient(90deg, var(--rosa), var(--rosa-claro));
+    border-radius: 25px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 16px #d6336c50;
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    background: #ffe0ea;
+    color: var(--cinza);
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+    header h1 { font-size: 30px; }
+    #lista-servicos {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+    h2 { font-size: 22px; }
+}
